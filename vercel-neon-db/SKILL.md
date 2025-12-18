@@ -1,6 +1,6 @@
 ---
 name: vercel-neon-db
-description: Complete deployment system for Vercel + Neon PostgreSQL database web applications. Provides battle-tested templates, automated setup scripts, and troubleshooting guides to avoid common deployment errors. Use when deploying any web application requiring database persistence: (1) Full-stack web apps with user data, (2) Social features and messaging systems, (3) Content management systems, (4) Any application needing cross-user data persistence
+description: "Complete deployment system for Vercel + Neon PostgreSQL database web applications. Provides battle-tested templates, automated setup scripts, and troubleshooting guides to avoid common deployment errors. Use when deploying any web application requiring database persistence: (1) Full-stack web apps with user data, (2) Social features and messaging systems, (3) Content management systems, (4) Any application needing cross-user data persistence"
 ---
 
 # Vercel + Neon Database Deployment System
